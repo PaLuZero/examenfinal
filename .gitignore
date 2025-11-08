@@ -1,0 +1,33 @@
+# Archivos del sistema
+*.iml
+.gradle
+/local.properties
+/.idea/
+/.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.log
+
+# Archivos de configuración sensibles
+google-services.json
+app/google-services.json
+*.keystore
+*.jks
+
+# Archivos de Android Studio
+.idea/
+*.ipr
+*.iws
+/out/
+gen/
+build/
+
+# Archivos del sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archivos de Firebase
+firebase-debug.log
